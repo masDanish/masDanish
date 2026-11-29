@@ -2,7 +2,7 @@
 
 ###
 
-<p align="left">My name is Danish Dhiahurrahman.<br>I'am a AI and Robotic Engineer</p>
+<p align="left">My name is Danish Dhiahurrahman.<br>I'am a AI and back end Engineer</p>
 
 ###
 
